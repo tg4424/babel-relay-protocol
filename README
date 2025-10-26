@@ -1,0 +1,24 @@
+# Babel Relay Protocol
+
+Babel Relay is a minimal, verifiable communication standard designed to let any blockchain  
+transmit events and proofs to any other chain. It defines only one thing: **how truth moves.**
+
+---
+
+## Status
+**Stage:** Draft v0.1  
+**Date:** October 2025  
+**Author:** Braxton Chen (tg4424)  
+**License:** MIT
+
+---
+
+## Overview
+Babel Relay defines a minimal message format and verification process  
+to enable cross-chain communication without intermediaries.  
+
+It focuses solely on the transmission of verifiable events between heterogeneous blockchains,  
+without prescribing governance, incentives, or application logic.  
+
+This document specifies the core data structures, message flow, and security assumptions  
+necessary to ensure reliable interchain communication.
